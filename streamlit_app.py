@@ -499,7 +499,16 @@ with st.sidebar:
                     st.code(cq, language="text")
             
 # --- Tabs: Feedback + Tutor chat ---
-tab_feedback, tab_chat = st.tabs(["📝 Exam Assistant", "💬 General Chat"])
+st.markdown("""
+<style>
+button[data-baseweb="tab"] p {
+    font-size: 1.3rem !important;
+    font-weight: 700 !important;
+}
+</style>
+""", unsafe_allow_html=True)
+
+tab_feedback, tab_chat = st.tabs(["📝 Exam Assistant", "💬 General Chat (Course Booklet)"])
 
 # Small helper: persist latest run per case+question
 def _key(case_id: str, q_label: str) -> str:
@@ -508,8 +517,6 @@ def _key(case_id: str, q_label: str) -> str:
 # --- REPLACEMENT FEEDBACK TAB (full block) ----
 
 with tab_feedback:
-
-    st.subheader("Exam Assistant")
 
     # -----------------------------
     # 1. CASE SELECTION (kept unchanged)
@@ -848,7 +855,7 @@ with tab_chat:
         
     render_conversation(
         state_key="tutor_chat",
-        title="General Chat (Course Material)",
+        title="",
         placeholder="Ask the tutor…",
         on_ask=on_ask_tutor,
         clear_label="🗑️ Clear chat for new topics! ",
