@@ -499,21 +499,32 @@ with st.sidebar:
                     st.code(cq, language="text")
             
 # --- Tabs: Feedback + Tutor chat ---
+# --- Tabs: Feedback + Tutor chat ---
 st.markdown("""
 <style>
-.stTabs [data-baseweb="tab-list"] button {
+/* Make tab labels substantially larger and bolder */
+.stTabs [data-baseweb="tab"] p {
     font-size: 28px !important;
-    font-weight: 700 !important;
-    padding: 16px 24px !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
 }
 
-.stTabs [data-baseweb="tab-list"] button * {
-    font-size: 28px !important;
-    font-weight: 700 !important;
+/* Give tabs more space */
+.stTabs [data-baseweb="tab"] {
+    padding: 16px 28px !important;
+}
+
+/* Highlight the selected tab */
+.stTabs [aria-selected="true"] {
+    color: #123B7A !important;
+    border-bottom: 4px solid #123B7A !important;
 }
 </style>
 """, unsafe_allow_html=True)
-tab_feedback, tab_chat = st.tabs(["📝 Exam Assistant", "💬 General Chat (Course Booklet)"])
+
+tab_feedback, tab_chat = st.tabs(
+    ["📝 Exam Assistant", "💬 General Chat (Course Booklet)"]
+)
 
 # Small helper: persist latest run per case+question
 def _key(case_id: str, q_label: str) -> str:
