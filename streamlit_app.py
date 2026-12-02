@@ -499,7 +499,7 @@ with st.sidebar:
                     st.code(cq, language="text")
             
 # --- Tabs: Feedback + Tutor chat ---
-tab_feedback, tab_chat = st.tabs(["📝 Exam Assistant", "💬 EUCapML Booklet"])
+tab_feedback, tab_chat = st.tabs(["📝 Exam Assistant", "💬 General Chat"])
 
 # Small helper: persist latest run per case+question
 def _key(case_id: str, q_label: str) -> str:
