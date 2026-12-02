@@ -501,14 +501,15 @@ with st.sidebar:
 # --- Tabs: Feedback + Tutor chat ---
 st.markdown("""
 <style>
-button[data-baseweb="tab"] {
-    padding: 14px 24px !important;
+.stTabs [data-baseweb="tab-list"] button {
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    padding: 16px 24px !important;
 }
 
-button[data-baseweb="tab"] p {
-    font-size: 1.8rem !important;
-    font-weight: 800 !important;
-    line-height: 1.3 !important;
+.stTabs [data-baseweb="tab-list"] button * {
+    font-size: 28px !important;
+    font-weight: 700 !important;
 }
 </style>
 """, unsafe_allow_html=True)
