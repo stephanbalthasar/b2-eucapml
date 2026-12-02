@@ -499,25 +499,17 @@ with st.sidebar:
                     st.code(cq, language="text")
             
 # --- Tabs: Feedback + Tutor chat ---
-# --- Tabs: Feedback + Tutor chat ---
+
 st.markdown("""
 <style>
-/* Make tab labels substantially larger and bolder */
-.stTabs [data-baseweb="tab"] p {
+.stTabs button[role="tab"] p {
     font-size: 28px !important;
     font-weight: 800 !important;
     line-height: 1.4 !important;
 }
 
-/* Give tabs more space */
-.stTabs [data-baseweb="tab"] {
-    padding: 16px 28px !important;
-}
-
-/* Highlight the selected tab */
-.stTabs [aria-selected="true"] {
-    color: #123B7A !important;
-    border-bottom: 4px solid #123B7A !important;
+.stTabs button[role="tab"] {
+    padding: 16px 24px !important;
 }
 </style>
 """, unsafe_allow_html=True)
