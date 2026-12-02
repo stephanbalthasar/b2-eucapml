@@ -500,22 +500,8 @@ with st.sidebar:
             
 # --- Tabs: Feedback + Tutor chat ---
 
-st.markdown("""
-<style>
-.stTabs button[role="tab"] p {
-    font-size: 28px !important;
-    font-weight: 800 !important;
-    line-height: 1.4 !important;
-}
-
-.stTabs button[role="tab"] {
-    padding: 16px 24px !important;
-}
-</style>
-""", unsafe_allow_html=True)
-
 tab_feedback, tab_chat = st.tabs(
-    ["📝 Exam Assistant", "💬 General Chat (Course Booklet)"]
+    ["📝 EXAM ASSISTANT", "💬 GENERAL CHAT (COURSE BOOKLET)"]
 )
 
 # Small helper: persist latest run per case+question
